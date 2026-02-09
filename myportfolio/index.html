@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI/ML Engineer Portfolio</title>
+    <meta name="description"
+        content="Portfolio of a Futuristic AI/ML Engineer. Engineering Intelligent Systems for the Real World.">
+    <meta name="keywords"
+        content="AI Engineer, Machine Learning, Computer Vision, Deep Learning, Portfolio, Defense Tech">
+    <meta name="author" content="Saart">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com/">
+    <meta property="og:title" content="AI/ML Engineer Portfolio">
+    <meta property="og:description" content="Engineering Intelligent Systems for the Real World.">
+    <meta property="og:image" content="https://example.com/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://example.com/">
+    <meta property="twitter:title" content="AI/ML Engineer Portfolio">
+    <meta property="twitter:description" content="Engineering Intelligent Systems for the Real World.">
+    <meta property="twitter:image" content="https://example.com/og-image.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div
+        class="fixed inset-0 -z-10 h-full w-full bg-slate-950 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(120,119,198,0.3),rgba(255,255,255,0))]">
+    </div>
+    <div
+        class="absolute top-0 z-[-2] h-screen w-screen bg-transparent bg-[radial-gradient(100%_50%_at_50%_0%,rgba(0,163,255,0.13)_0,rgba(0,163,255,0)_50%,rgba(0,163,255,0)_100%)]">
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 w-full z-50 glass-effect border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#"
+                class="text-xl font-bold font-mono tracking-tighter text-white hover:text-accent transition-colors">
+                <span class="text-accent">&lt;</span>AARTHY_S<span class="text-accent">/&gt;</span>
+            </a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#about"
+                    class="nav-link text-sm uppercase tracking-widest text-slate-400 hover:text-white transition-colors">Mission</a>
+                <a href="#experience"
+                    class="nav-link text-sm uppercase tracking-widest text-slate-400 hover:text-white transition-colors">Journey</a>
+                <a href="#education"
+                    class="nav-link text-sm uppercase tracking-widest text-slate-400 hover:text-white transition-colors">Education</a>
+                <a href="#projects"
+                    class="nav-link text-sm uppercase tracking-widest text-slate-400 hover:text-white transition-colors">Projects</a>
+                <a href="#skills"
+                    class="nav-link text-sm uppercase tracking-widest text-slate-400 hover:text-white transition-colors">Arsenal</a>
+                <a href="#contact" class="btn-cyber-cta"><span>Contact</span></a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-white hover:text-accent transition-colors" id="mobile-menu-btn">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-[60] bg-black/95 backdrop-blur-xl transform translate-x-full transition-transform duration-300 md:hidden flex flex-col items-center justify-center space-y-8">
+        <button id="mobile-menu-close" class="absolute top-6 right-6 text-slate-400 hover:text-white transition-colors">
+            <i data-lucide="x" class="w-8 h-8"></i>
+        </button>
+
+        <a href="#about"
+            class="mobile-nav-link text-2xl font-bold text-slate-300 hover:text-white transition-colors">Mission</a>
+        <a href="#experience"
+            class="mobile-nav-link text-2xl font-bold text-slate-300 hover:text-white transition-colors">Journey</a>
+        <a href="#education"
+            class="mobile-nav-link text-2xl font-bold text-slate-300 hover:text-white transition-colors">Education</a>
+        <a href="#projects"
+            class="mobile-nav-link text-2xl font-bold text-slate-300 hover:text-white transition-colors">Projects</a>
+        <a href="#skills"
+            class="mobile-nav-link text-2xl font-bold text-slate-300 hover:text-white transition-colors">Arsenal</a>
+        <a href="https://drive.google.com/file/d/1DxfDXQ6FC2mnm9QT3p-d9q36GbehSTA5/view?usp=drive_link" target="_blank"
+            class="btn-primary">Download Resume</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="hero" class="relative h-screen flex items-center justify-center overflow-hidden pt-20">
+        <!-- Canvas Background for Animation -->
+        <canvas id="hero-canvas" class="absolute inset-0 w-full h-full opacity-60"></canvas>
+
+        <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+            <div
+                class="inline-block px-3 py-1 mb-6 rounded-full glass-effect border border-accent/20 text-accent text-xs font-mono uppercase tracking-widest animate-fade-in-up">
+                System Status: Online
+            </div>
+            <h1
+                class="text-6xl md:text-8xl lg:text-9xl font-bold tracking-tighter text-white mb-6 animate-fade-in-up delay-100">
+                AARTHY S
+            </h1>
+            <p
+                class="text-xl md:text-3xl text-slate-300 mb-10 max-w-3xl mx-auto animate-fade-in-up delay-200 font-light leading-relaxed">
+                Engineering Intelligent Systems for <br><span class="text-white font-semibold">Real-World Impact.</span>
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6 animate-fade-in-up delay-300">
+                <a href="#projects" class="btn-primary group">
+                    View Deployed Systems
+                    <i data-lucide="arrow-right" class="group-hover:translate-x-1 transition-transform"></i>
+                </a>
+                <a href="https://drive.google.com/file/d/1DxfDXQ6FC2mnm9QT3p-d9q36GbehSTA5/view?usp=drive_link"
+                    target="_blank" class="btn-secondary">
+                    Download Resume
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About / Mission Protocol Section -->
+    <section id="about" class="py-32 relative">
+        <div class="max-w-4xl mx-auto px-6 animate-on-scroll text-center">
+            <h2 class="section-title mb-12">Mission Protocol</h2>
+            <div class="space-y-8 text-lg text-slate-400 leading-relaxed">
+                <p>
+                    I am an <span class="text-white font-medium">Artificial Intelligence and Machine Learning
+                        engineer</span> with a strong foundation in deep learning, computer vision, and
+                    intelligent system design. I enjoy building technology that moves beyond experimentation
+                    into <span class="text-white font-medium">practical, real-world use</span>.
+                </p>
+                <p>
+                    My goal is to develop <span class="text-white font-medium">reliable AI systems</span> that solve
+                    meaningful problems and create
+                    measurable impact. I approach engineering with curiosity, discipline, and a continuous drive
+                    to learn — focusing not just on how systems work, but on how they can be applied responsibly
+                    and effectively in real environments.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engineering Journey Section -->
+    <section id="experience" class="py-24 bg-slate-900/20">
+        <div class="max-w-4xl mx-auto px-6 animate-on-scroll">
+            <h2 class="section-title mb-16 text-center">Engineering Journey</h2>
+
+            <div class="relative border-l border-white/10 ml-6 md:ml-10 space-y-16">
+                <!-- Timeline Item: PaperX -->
+                <div class="relative pl-12 group">
+                    <div
+                        class="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-accent ring-4 ring-bg-dark group-hover:ring-accent/50 transition-all">
+                    </div>
+                    <span class="text-accent font-mono text-xs mb-2 block tracking-widest">DEC 2025 — JAN 2026</span>
+                    <h3 class="text-2xl font-bold text-white mb-2">AI Agent Architect Intern</h3>
+                    <h4 class="text-lg text-slate-400 mb-4">PaperX.tech | Pondicherry</h4>
+                    <p class="text-slate-300 leading-relaxed text-sm max-w-2xl">
+                        Designed scalable patterns for autonomous agent systems. Focused on intelligent agent
+                        development and applied AI architecture to solve complex interaction problems.
+                    </p>
+                </div>
+
+                <!-- Timeline Item: HAL -->
+                <div class="relative pl-12 group">
+                    <div
+                        class="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-white ring-4 ring-bg-dark group-hover:ring-white/50 transition-all">
+                    </div>
+                    <span class="text-slate-500 font-mono text-xs mb-2 block tracking-widest">MAR 2025 — APR 2025</span>
+                    <h3 class="text-2xl font-bold text-white mb-2">AI/ML Software Architect Intern</h3>
+                    <h4 class="text-lg text-slate-400 mb-4">Hindustan Aeronautics Limited (HAL) | Bengaluru</h4>
+                    <p class="text-slate-300 leading-relaxed text-sm max-w-2xl">
+                        Gained critical exposure to aerospace-grade engineering environments. Contributed to
+                        architectural designs for AI integration within high-reliability software systems.
+                    </p>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-24 relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-6 animate-on-scroll">
+            <h2 class="section-title mb-12 text-center">Education</h2>
+
+            <div
+                class="glass-effect p-8 md:p-12 rounded-2xl border border-white/5 relative overflow-hidden group hover:border-accent/20 transition-all">
+                <div
+                    class="absolute -right-20 -top-20 w-64 h-64 bg-accent/5 rounded-full blur-3xl group-hover:bg-accent/10 transition-all">
+                </div>
+
+                <div class="relative z-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                    <div>
+                        <span class="text-accent font-mono text-xs mb-3 block tracking-widest">2022 — 2026</span>
+                        <h3 class="text-3xl font-bold text-white mb-2">B.Tech in AI & Machine Learning</h3>
+                        <h4 class="text-xl text-slate-400 mb-6">Manakula Vinayagar Institute of Technology - Pondicherry
+                        </h4>
+
+                        <p class="text-slate-300 leading-relaxed max-w-2xl">
+                            <span class="text-white font-bold bg-white/10 px-2 py-0.5 rounded text-sm mr-2">GPA:
+                                8.67</span>
+
+                        </p>
+                    </div>
+
+                    <div class="hidden md:block">
+                        <div class="p-4 rounded-full bg-white/5 border border-white/10 text-white">
+                            <i data-lucide="graduation-cap" class="w-10 h-10"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24">
+        <div class="max-w-7xl mx-auto px-6 animate-on-scroll">
+            <h2 class="section-title mb-12">Deployed Systems & Research</h2>
+
+            <!-- Project Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1: Autonomous Litter Detection -->
+                <div
+                    class="project-card glass-effect hover-card flex flex-col h-full p-8 rounded-2xl border border-white/5">
+                    <div class="flex items-start justify-between mb-6">
+                        <div class="p-3 rounded-lg bg-green-500/10 border border-green-500/20 text-green-400">
+                            <i data-lucide="scan-line" class="w-8 h-8"></i>
+                        </div>
+                        <i data-lucide="arrow-up-right" class="text-slate-600 w-6 h-6"></i>
+                    </div>
+
+                    <h3 class="text-2xl font-bold text-white mb-3">Autonomous Litter Detection</h3>
+                    <p class="text-slate-400 text-sm mb-6 flex-grow leading-relaxed">
+                        An environmental intelligence system engineered to automate cleanliness enforcement in
+                        high-traffic zones.
+                        Leverages state-of-the-art Computer Vision to detect littering behavior in real-time.
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="tech-badge-sm">Python</span>
+                        <span class="tech-badge-sm">YOLOv5</span>
+                        <span class="tech-badge-sm">OpenCV</span>
+                        <span class="tech-badge-sm">Computer Vision</span>
+                    </div>
+
+
+                </div>
+
+                <!-- Project Card 2: Debrief -->
+                <div
+                    class="project-card glass-effect hover-card flex flex-col h-full p-8 rounded-2xl border border-white/5">
+                    <div class="flex items-start justify-between mb-6">
+                        <div class="p-3 rounded-lg bg-blue-500/10 border border-blue-500/20 text-blue-400">
+                            <i data-lucide="plane" class="w-8 h-8"></i>
+                        </div>
+                        <i data-lucide="arrow-up-right" class="text-slate-600 w-6 h-6"></i>
+                    </div>
+
+                    <h3 class="text-2xl font-bold text-white mb-3">Flight Data Debrief System</h3>
+                    <p class="text-slate-400 text-sm mb-6 flex-grow leading-relaxed">
+                        An aerospace-grade anomaly detection pipeline using specialized LSTM networks.
+                        Visualizes high-dimensional flight telemetry to identify critical safety events post-flight.
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="tech-badge-sm">LSTM</span>
+                        <span class="tech-badge-sm">TensorFlow</span>
+                        <span class="tech-badge-sm">React</span>
+                        <span class="tech-badge-sm">Flask</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 3: Heartbot -->
+                <div
+                    class="project-card glass-effect hover-card flex flex-col h-full p-8 rounded-2xl border border-white/5">
+                    <div class="flex items-start justify-between mb-6">
+                        <div class="p-3 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-emerald-400">
+                            <i data-lucide="heart-pulse" class="w-8 h-8"></i>
+                        </div>
+                        <i data-lucide="arrow-up-right" class="text-slate-600 w-6 h-6"></i>
+                    </div>
+
+                    <h3 class="text-2xl font-bold text-white mb-3">HealthyHeart AI Agent</h3>
+                    <p class="text-slate-400 text-sm mb-6 flex-grow leading-relaxed">
+                        A specialized RAG-based Generative AI chatbot built with LangChain.
+                        Provides verified cardiac health insights, bridging the gap between medical data and patient
+                        understanding.
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="tech-badge-sm">LangChain</span>
+                        <span class="tech-badge-sm">RAG</span>
+                        <span class="tech-badge-sm">LLMs</span>
+                        <span class="tech-badge-sm">GenAI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 bg-slate-900/20">
+        <div class="max-w-7xl mx-auto px-6 animate-on-scroll">
+            <h2 class="section-title mb-12">Technical Arsenal</h2>
+            <!-- ... content ... -->
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Skill Card: AI Core -->
+                <div class="skill-card group hover:border-accent/50">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-bold text-white group-hover:text-accent transition-colors">AI Core</h3>
+                        <i data-lucide="brain-circuit"
+                            class="text-slate-500 group-hover:text-accent transition-colors"></i>
+                    </div>
+                    <ul class="space-y-2 font-mono text-sm">
+                        <li class="skill-item">Deep Learning</li>
+                        <li class="skill-item">Neural Networks</li>
+                        <li class="skill-item">Generative AI</li>
+                        <li class="skill-item">LLM Architectures</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card: Computer Vision -->
+                <div class="skill-card group hover:border-accent/50">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-bold text-white group-hover:text-accent transition-colors">Computer
+                            Vision</h3>
+                        <i data-lucide="scan-face" class="text-slate-500 group-hover:text-accent transition-colors"></i>
+                    </div>
+                    <ul class="space-y-2 font-mono text-sm">
+                        <li class="skill-item">YOLOv5 / YOLOv8</li>
+                        <li class="skill-item">OpenCV</li>
+                        <li class="skill-item">Object Detection</li>
+                        <li class="skill-item">Image Processing</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card: Engineering -->
+                <div class="skill-card group hover:border-accent/50">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-bold text-white group-hover:text-accent transition-colors">Engineering
+                        </h3>
+                        <i data-lucide="terminal-square"
+                            class="text-slate-500 group-hover:text-accent transition-colors"></i>
+                    </div>
+                    <ul class="space-y-2 font-mono text-sm">
+                        <li class="skill-item">Python (NumPy, TF)</li>
+                        <li class="skill-item">TensorFlow / Keras</li>
+                        <li class="skill-item">FastAPI / Flask</li>
+                        <li class="skill-item">C / C++</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card: Tooling -->
+                <div class="skill-card group hover:border-accent/50">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-bold text-white group-hover:text-accent transition-colors">Tooling</h3>
+                        <i data-lucide="settings-2"
+                            class="text-slate-500 group-hover:text-accent transition-colors"></i>
+                    </div>
+                    <ul class="space-y-2 font-mono text-sm">
+                        <li class="skill-item">Git / GitHub</li>
+                        <li class="skill-item">Hugging Face</li>
+                        <li class="skill-item">Kaggle / Colab</li>
+                        <li class="skill-item">MATLAB</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Achievements Section -->
+    <section id="certifications" class="py-24">
+        <div class="max-w-7xl mx-auto px-6 animate-on-scroll">
+            <h2 class="section-title mb-12">Credibility & Achievements</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <!-- Professional Certifications -->
+                <div class="glass-effect p-8 rounded-2xl border border-white/5 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <i data-lucide="award" class="w-24 h-24 text-accent"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-8 flex items-center gap-3 relative z-10">
+                        <i data-lucide="badge-check" class="text-accent"></i> Professional Certifications
+                    </h3>
+                    <ul class="space-y-6 relative z-10">
+                        <li class="flex items-start gap-4">
+                            <span class="text-accent font-bold mt-1">01</span>
+                            <div>
+                                <h4 class="text-white font-bold text-lg">Deep Learning Specialization</h4>
+                                <p class="text-slate-400 text-sm font-mono">Coursera | Advanced Neural Networks</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <span class="text-accent font-bold mt-1">02</span>
+                            <div>
+                                <h4 class="text-white font-bold text-lg">AWS Academy Graduate</h4>
+                                <p class="text-slate-400 text-sm font-mono">AWS Academy Cloud Foundations</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <span class="text-accent font-bold mt-1">03</span>
+                            <div>
+                                <h4 class="text-white font-bold text-lg">Gen AI Certification</h4>
+                                <p class="text-slate-400 text-sm font-mono">GUVI | Generative AI & GIT</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Hackathons & Impact -->
+                <div class="glass-effect p-8 rounded-2xl border border-white/5 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <i data-lucide="trophy" class="w-24 h-24 text-yellow-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-8 flex items-center gap-3 relative z-10">
+                        <i data-lucide="flame" class="text-yellow-500"></i> Competitive Engineering
+                    </h3>
+                    <div class="space-y-6 relative z-10">
+                        <div class="border-l-2 border-yellow-500/50 pl-6 py-1">
+                            <h4 class="text-white font-bold text-lg">Web Warriors: Top 10 Finalist</h4>
+                            <p class="text-slate-400 text-sm mb-2">Datanerdz AI</p>
+                            <p class="text-slate-500 text-xs italic">"Recognized for innovative implementations in
+                                AI/Web integration."</p>
+                        </div>
+
+                        <div class="border-l-2 border-yellow-500/50 pl-6 py-1">
+                            <h4 class="text-white font-bold text-lg">AI IGNITE National Hackathon</h4>
+                            <p class="text-slate-400 text-sm mb-2">36-Hour National Level Event</p>
+                            <p class="text-slate-500 text-xs italic">"Theme: Research to Real-world Impact. Built
+                                scalable AI prototypes."</p>
+                        </div>
+
+                        <div class="flex gap-2 pt-4">
+                            <span
+                                class="px-3 py-1 bg-slate-800 rounded text-xs text-slate-300 border border-white/5">NIT
+                                Gyanith Workshop</span>
+                            <span
+                                class="px-3 py-1 bg-slate-800 rounded text-xs text-slate-300 border border-white/5">TCS
+                                Node.js Workshop</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section id="vision" class="py-32 relative overflow-hidden bg-slate-950">
+        <div class="absolute inset-0 bg-accent/5 opacity-0 hover:opacity-100 transition-opacity duration-700"></div>
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-40 -right-40 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-5xl mx-auto px-6 text-center relative z-10 animate-on-scroll">
+
+            <h2 class="text-3xl md:text-5xl font-bold text-white leading-tight mb-10">
+                "I aim to design intelligent systems that extend beyond software into <span
+                    class="text-accent underline decoration-accent/30 underline-offset-8">infrastructure, aerospace, and
+                    high-reliability environments</span>."
+            </h2>
+            <div class="flex items-center justify-center gap-2">
+                <div class="w-2 h-2 rounded-full bg-accent animate-pulse"></div>
+                <div class="w-24 h-1 bg-accent/20 rounded-full overflow-hidden">
+                    <div class="w-1/2 h-full bg-accent animate-loading-bar"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="py-20 border-t border-white/5 bg-black relative">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-12">
+            <div class="text-center md:text-left">
+                <h3 class="text-2xl font-bold text-white mb-2 tracking-tight">Let's Build the Future</h3>
+                <p class="text-slate-500 text-sm max-w-md mx-auto md:mx-0">
+                    Open to engineering opportunities, research collaborations, and ambitious AI projects.
+                </p>
+            </div>
+
+            <div class="flex flex-col items-center md:items-end gap-6">
+                <div class="flex items-center gap-6">
+                    <a href="mailto:saarthi525@gmail.com"
+                        class="text-slate-400 hover:text-accent transition-colors flex items-center gap-2 group">
+                        <i data-lucide="mail" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-sm font-mono">+ Pondicherry</span>
+                    </a>
+                    <div class="h-4 w-px bg-white/10"></div>
+                    <a href="tel:6381415462"
+                        class="text-slate-400 hover:text-accent transition-colors flex items-center gap-2 group">
+                        <i data-lucide="phone" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-sm font-mono">6381415462</span>
+                    </a>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <a href="https://linkedin.com/in/s-aarthy-042376272/" target="_blank"
+                        class="btn-tech-outline text-xs py-2 px-4">
+                        <i data-lucide="linkedin" class="w-4 h-4"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/catmisty" target="_blank" class="btn-tech-outline text-xs py-2 px-4">
+                        <i data-lucide="github" class="w-4 h-4"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+    </footer>
+
+    <!-- Modal (Remains mostly same but ensured ID matches script) -->
+    <div id="project-modal" class="fixed inset-0 z-[100] hidden opacity-0 transition-opacity duration-300">
+        <!-- Backdrop -->
+        <div class="absolute inset-0 bg-black/90 backdrop-blur-md" id="modal-backdrop"></div>
+
+        <!-- Modal Content -->
+        <div class="absolute inset-0 flex items-center justify-center p-4">
+            <div class="relative w-full max-w-5xl h-[85vh] bg-slate-950 border border-white/10 rounded-2xl overflow-hidden flex flex-col shadow-2xl shadow-accent/5 transform scale-95 transition-transform duration-300"
+                id="modal-panel">
+
+                <!-- Modal Header -->
+                <div
+                    class="flex items-center justify-between p-6 border-b border-white/5 bg-slate-900/50 backdrop-blur-md z-10">
+                    <h3 class="text-2xl font-bold text-white font-mono" id="modal-title">Project Title</h3>
+                    <button id="modal-close"
+                        class="text-slate-400 hover:text-white transition-colors p-2 hover:bg-white/5 rounded-lg">
+                        <i data-lucide="x" class="w-6 h-6"></i>
+                    </button>
+                </div>
+
+                <!-- Modal Body (Scrollable) -->
+                <div class="overflow-y-auto flex-1 p-8 custom-scrollbar">
+                    <div class="grid lg:grid-cols-3 gap-8">
+                        <!-- Main Content -->
+                        <div class="lg:col-span-2 space-y-8">
+                            <!-- Visual Placeholder -->
+                            <div
+                                class="w-full aspect-video bg-slate-900 rounded-xl border border-white/5 flex items-center justify-center relative overflow-hidden group">
+                                <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+                                <div class="absolute inset-0 bg-gradient-to-br from-accent/5 to-transparent"></div>
+                                <i data-lucide="layout-template" class="text-slate-700 w-16 h-16"></i>
+                                <span class="text-slate-500 font-mono text-sm mt-4 absolute bottom-4">(System
+                                    Architecture Visualization)</span>
+                            </div>
+
+                            <div>
+                                <h4 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                                    <i data-lucide="cpu" class="text-accent w-5 h-5"></i> Engineering Challenges
+                                </h4>
+                                <p class="text-slate-300 leading-relaxed text-sm mb-6" id="modal-challenges">
+                                    Content goes here...
+                                </p>
+
+                                <h4 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                                    <i data-lucide="zap" class="text-accent w-5 h-5"></i> Solutions Implemented
+                                </h4>
+                                <p class="text-slate-300 leading-relaxed text-sm" id="modal-solutions">
+                                    Content goes here...
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Sidebar / Meta -->
+                        <div class="space-y-6">
+                            <div class="bg-slate-900 p-6 rounded-xl border border-white/5">
+                                <h4 class="text-xs uppercase tracking-widest text-slate-500 mb-4 font-bold">Tech Stack
+                                </h4>
+                                <div class="flex flex-wrap gap-2" id="modal-stack">
+                                    <!-- Stack items injected here -->
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-900 p-6 rounded-xl border border-white/5">
+                                <h4 class="text-xs uppercase tracking-widest text-slate-500 mb-4 font-bold">Performance
+                                    Metrics</h4>
+                                <ul class="space-y-3" id="modal-metrics">
+                                    <!-- Metrics injected here -->
+                                </ul>
+                            </div>
+
+                            <div class="flex flex-col gap-3">
+                                <a href="#" class="btn-primary w-full justify-center">
+                                    <i data-lucide="github" class="w-4 h-4"></i> View Code
+                                </a>
+                                <a href="#" class="btn-secondary w-full justify-center">
+                                    <i data-lucide="external-link" class="w-4 h-4"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
